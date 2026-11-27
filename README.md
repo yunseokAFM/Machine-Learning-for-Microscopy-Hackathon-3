@@ -1,5 +1,3 @@
-<div align="center">
-
 # Machine Learning for Microscopy Hackathon 3
 
 ### Sungkyunkwan University · Yunseok Kim Group
