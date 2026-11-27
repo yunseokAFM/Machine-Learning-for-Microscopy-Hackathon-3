@@ -1,4 +1,4 @@
-# Machine Learning for Microscopy Hackathon 3 - Dataset from Yunseok Kim Group
+## Machine Learning for Microscopy Hackathon 3 - Dataset from Yunseok Kim Group
 
 This repository contains datasets provided by the Yunseok Kim Group
 (Sungkyunkwan University, Republic of Korea) for the
